@@ -1,0 +1,12 @@
+pages:
+  image: alpine:latest
+  script:
+    - mkdir -p public/data public/docs
+    - cp index.html public/index.html
+    - cp data/* public/data/ || true
+    - cp docs/* public/docs/ || true
+  artifacts:
+    paths:
+      - public
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
