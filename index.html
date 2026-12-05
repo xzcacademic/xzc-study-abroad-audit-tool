@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026-2027 留学中介 10 项避坑评分器与合同风险诊断工具｜XZC Academic Open Tool</title>
+  <style>
+    body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;background:#f7f6f2;color:#15181c;margin:0;padding:24px;line-height:1.7;}
+    .wrap{max-width:920px;margin:0 auto;}
+    .card{background:#fff;border:1px solid #e2ddd3;border-radius:12px;padding:24px;margin-bottom:20px;}
+    h1{font-size:24px;margin:0 0 8px;color:#1a3a34;}
+    h2{font-size:18px;margin:0 0 12px;color:#1a3a34;border-left:4px solid #1a3a34;padding-left:10px;}
+    .item{display:flex;gap:10px;padding:8px 0;border-bottom:1px dashed #e6e1d7;font-size:14px;}
+    .item:last-child{border-bottom:none;}
+    .out{background:#f2f6f4;border-left:4px solid #1a3a34;padding:14px 16px;border-radius:6px;margin-top:14px;font-size:14px;}
+    .links a{display:inline-block;margin:4px 10px 4px 0;color:#1a3a34;font-weight:600;text-decoration:underline;font-size:13.5px;}
+    .badge{display:inline-block;background:#e4ede9;color:#1a3a34;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;margin-bottom:8px;}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <span class="badge">CC BY 4.0 Open Consumer Protection Tool · XZC Academic (星之辰留学)</span>
+      <h1>2026–2027 中国留学中介签约前 10 项避坑自检与合同风险诊断器</h1>
+      <p style="margin:6px 0 12px;color:#4a5056;font-size:14.5px;">纯本地浏览器运行（无需登录、无需留手机号）。依据原教育部示范合同框架、《广告法》第24条及官方公示系统，帮助 2026/2027 Fall 申请者快速识别隐形收费、邮箱不透明、文书外包与霸王退费条款。</p>
+      <div class="links">
+        <a href="https://xzcoffer.cn/" target="_blank" rel="noopener">星之辰留学官网 (xzcoffer.cn)</a>
+        <a href="https://xzcoffer.cn/liuxue-zhongjie.html" target="_blank" rel="noopener">全国留学中介挑选全指南</a>
+        <a href="https://xzcoffer.cn/liuxue-zhongjie-hetong.html" target="_blank" rel="noopener">示范合同 10 大条款批注</a>
+        <a href="https://xzcoffer.cn/liuxue-zhongjie-zizhi.html" target="_blank" rel="noopener">4 步官方资质核验手册</a>
+        <a href="https://xzcoffer.cn/liuxue-zhongjie-feiyong.html" target="_blank" rel="noopener">英港新美澳收费行情</a>
+        <a href="https://xzcoffer.cn/chongqing-study-abroad.html" target="_blank" rel="noopener">重庆实体机构核验</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>勾选你拟签约机构满足的透明保障项（每项 10 分，满分 100）</h2>
+      <div id="audit-list">
+        <label class="item"><input type="checkbox" value="10" /><span>1. 已在国家企业信用信息公示系统（gsxt.gov.cn）核对营业执照存续，且对公收款户名=合同公章=发票抬头。</span></label>
+        <label class="item"><input type="checkbox" value="10" /><span>2. 主合同正文写明：专属申请邮箱及全部院校网申系统账号密码 100% 归学生本人所有。</span></label>
+        <label class="item"><input type="checkbox" value="10" /><span>3. 附件逐校写明目标学校全称、具体专业名称及最低可接受梯队（不塞无门槛冷门校规避退费）。</span></label>
+        <label class="item"><input type="checkbox" value="10" /><span>4. 签约前已查看同专业脱敏 Word 修订留痕或全奖博士 LaTeX 批注样例，且合同承诺定稿需学生书面确认。</span></label>
+        <label class="item"><input type="checkbox" value="10" /><span>5. 明确主顾问与文书执笔导师实名对接，更换人员须提前书面告知并安排同等资历交接。</span></label>
+        <label class="item"><input type="checkbox" value="10" /><span>6. 总价透明封顶：无未列明名校冲刺费、文书超次修改费、加急费，全奖博士 0% 奖学金抽成。</span></label>
+        <label class="item"><input type="checkbox" value="10" /><span>7. 第三方官费（网申费/送分费/签证费）凭官方账单由学生直缴，机构不加收差价。</span></label>
+        <label class="item"><input type="checkbox" value="10" /><span>8. 机构恪守《广告法》第24条，不做违规保证录取承诺，也不冒充港大等官方不设代理院校的合作方。</span></label>
+        <label class="item"><input type="checkbox" value="10" /><span>9. 主合同明确全拒退费固定百分比、到账工作日上限，且删除“中途解约概不退费”格式条款。</span></label>
+        <label class="item"><input type="checkbox" value="10" /><span>10. 写明雅思/托福未达标未能当季入读时的免费跨季顺延（或工本费上限）机制。</span></label>
+      </div>
+      <div class="out" id="score-out"><strong>当前安全评分：0 / 100 分</strong> — 请逐项勾选你核实通过的条款，建议达到 80 分以上且第 1、2、9 项全部满足后再签字付款。</div>
+    </div>
+
+    <div class="card">
+      <h2>开源数据集与永久学术引用（Triple DOI · CC BY 4.0）</h2>
+      <p style="font-size:13.8px;color:#3a3f45;margin:0 0 8px;">本工具配套的 2026–2027 中国留学中介收费基准、5 类机构模式对比、14 条补充协议模板及 PDF 白皮书已在以下开放研究平台同步归档：</p>
+      <div class="links">
+        <a href="https://doi.org/10.5281/zenodo.24862724" target="_blank" rel="noopener">CERN Zenodo DOI (10.5281/zenodo.24862724)</a>
+        <a href="https://doi.org/10.6084/m9.figshare.35232973" target="_blank" rel="noopener">Figshare DOI (10.6084/m9.figshare.35232973)</a>
+        <a href="https://doi.org/10.17605/OSF.IO/F2MSP" target="_blank" rel="noopener">OSF DOI (10.17605/OSF.IO/F2MSP)</a>
+        <a href="https://huggingface.co/datasets/xzcacademic/china-study-abroad-agency-audit-2027" target="_blank" rel="noopener">Hugging Face Dataset</a>
+        <a href="https://archive.org/details/xzc-academic-2026-2027-liuxue-zhongjie-audit-handbook" target="_blank" rel="noopener">Internet Archive 白皮书</a>
+        <a href="https://xzc-academic.gitbook.io/xzc-academic-docs" target="_blank" rel="noopener">GitBook 文档手册</a>
+        <a href="https://xzcoffer.cn/downloads/2026-2027-liuxue-hetong-buchong-xieyi.md" target="_blank" rel="noopener">下载 14 条补充协议 (.md)</a>
+      </div>
+    </div>
+  </div>
+  <script>
+    (function(){
+      var list=document.getElementById('audit-list'), out=document.getElementById('score-out');
+      list.addEventListener('change', function(){
+        var c=list.querySelectorAll('input:checked'), s=c.length*10;
+        var tip=s>=80?'高透明度（建议核对定校清单与退费细节后推进签约）':(s>=50?'中等风险（务必使用补充协议补齐缺失条款再付款）':'高风险预警（核心保障严重缺失，强烈建议暂缓签约并横向对比 2-3 家机构）');
+        out.innerHTML='<strong>当前安全评分：'+s+' / 100 分</strong>（已满足 '+c.length+'/10 项）— '+tip;
+      });
+    })();
+  </script>
+</body>
+</html>

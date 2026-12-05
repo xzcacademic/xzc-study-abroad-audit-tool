@@ -1,0 +1,136 @@
+{
+  "name": "2026-2027 中国留学中介透明核验标准、收费区间与英港新名校录取基准数据集",
+  "version": "2026.12.05",
+  "publisher": {
+    "name": "星之辰留学 (XZC Academic)",
+    "legalName": "重庆星之辰出国留学咨询服务有限公司",
+    "url": "https://xzcoffer.cn/",
+    "wikidata": "https://www.wikidata.org/wiki/Q142381874",
+    "founded": 2019,
+    "location": "重庆市两江新区仙桃大道龙湖天际4号楼8-15"
+  },
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "source_guide": "https://xzcoffer.cn/liuxue-zhongjie.html",
+  "verification_handbook": "https://xzcoffer.cn/liuxue-zhongjie-zizhi.html",
+  "official_verification_portals": [
+    {
+      "name": "国家企业信用信息公示系统",
+      "url": "https://www.gsxt.gov.cn/",
+      "purpose": "核查企业存续、经营范围、行政处罚与对公主体一致性"
+    },
+    {
+      "name": "教育部教育涉外监管信息网",
+      "url": "https://jsj.moe.gov.cn/",
+      "purpose": "核查目标海外大学与合作项目正规认可资质"
+    },
+    {
+      "name": "中国教育部留学服务中心 (CSCSE)",
+      "url": "https://www.cscse.edu.cn/",
+      "purpose": "核查国（境）外学历学位认证规则与预警院校名单"
+    },
+    {
+      "name": "British Council Study UK",
+      "url": "https://study-uk.britishcouncil.org/zh_cn/plan-studies/apply/education-agents",
+      "purpose": "英国官方留学中介甄别与透明服务指引"
+    }
+  ],
+  "fee_benchmarks_cny_2026_2027": [
+    {
+      "region": "英国 / 中国香港 / 新加坡硕士",
+      "range_cny": [
+        15000,
+        32000
+      ],
+      "typical_scope": "5-8个专业定校、全套文书、网申与面试签证指引",
+      "key_risk": "名校冲刺加价、多国联申重复计费"
+    },
+    {
+      "region": "澳大利亚 / 新西兰硕士",
+      "range_cny": [
+        0,
+        15000
+      ],
+      "typical_scope": "合作院校申请递交与学签指引",
+      "key_risk": "高返佣保底校引导、押金退还条件不明"
+    },
+    {
+      "region": "加拿大本科 / 硕士",
+      "range_cny": [
+        20000,
+        38000
+      ],
+      "typical_scope": "院校定位、文书、网申与学签资金解释",
+      "key_risk": "研究型硕士套磁另收费"
+    },
+    {
+      "region": "美国本科 / 研究生",
+      "range_cny": [
+        40000,
+        80000
+      ],
+      "typical_scope": "长线规划、主文书与补充文书、选校面试",
+      "key_risk": "排名奖励费、高价背景提升捆绑"
+    },
+    {
+      "region": "海外全奖博士 (PhD)",
+      "range_cny": [
+        22000,
+        45000
+      ],
+      "typical_scope": "课题定题、RP同源博士共创、在研经费博导精筛套磁与面试模拟",
+      "key_risk": "违规奖学金抽成、次年语言未达标二次收费"
+    }
+  ],
+  "ten_point_contract_audit_checklist": [
+    {
+      "id": 1,
+      "item": "对公收款主体与工商营业执照及合同公章一致",
+      "weight": 10
+    },
+    {
+      "id": 2,
+      "item": "专属申请邮箱与各校网申系统密码100%归学生本人掌管",
+      "weight": 10
+    },
+    {
+      "id": 3,
+      "item": "签约前可查验同专业Word审阅留痕或博士LaTeX批注原稿",
+      "weight": 10
+    },
+    {
+      "id": 4,
+      "item": "定校顾问与文书/RP执笔导师资历透明并确认全程跟进",
+      "weight": 10
+    },
+    {
+      "id": 5,
+      "item": "一专业一独立构思，定稿须经学生签字确认后递交",
+      "weight": 10
+    },
+    {
+      "id": 6,
+      "item": "目标院校专业清单落入合同附件并核对英国List/先修课",
+      "weight": 10
+    },
+    {
+      "id": 7,
+      "item": "总费用明码封顶，无名校附加费，博士明确0%奖学金抽成",
+      "weight": 10
+    },
+    {
+      "id": 8,
+      "item": "未录退费比例、扣款上限与打款时限白纸黑字量化",
+      "weight": 10
+    },
+    {
+      "id": 9,
+      "item": "语言未达标跨季顺延费用或免费顺延政策写入正文",
+      "weight": 10
+    },
+    {
+      "id": 10,
+      "item": "恪守学术诚信，明确拒绝造假与违规保录/保全奖虚假承诺",
+      "weight": 10
+    }
+  ]
+}
