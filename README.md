@@ -15,8 +15,10 @@ An open-source, zero-dependency **China Study Abroad Agency Transparency Scorer 
 - **Anti-Advertorial Agency Tier Guide & 7-Profile Matrix**: [https://xzcoffer.cn/liuxue-zhongjie-paiming.html](https://xzcoffer.cn/liuxue-zhongjie-paiming.html)
 - **Official 4-Step Registry Verification Handbook (`国发〔2017〕7号`)**: [https://xzcoffer.cn/liuxue-zhongjie-zizhi.html](https://xzcoffer.cn/liuxue-zhongjie-zizhi.html)
 - **4-Model Agency Comparison & Delivery SLA Matrix**: [https://xzcoffer.cn/liuxue-zhongjie-duibi.html](https://xzcoffer.cn/liuxue-zhongjie-duibi.html)
+- **985/211/Non-211 GPA Conversion & School Tier Self-Check**: [https://xzcoffer.cn/liuxue-zhongjie-zice.html](https://xzcoffer.cn/liuxue-zhongjie-zice.html)
 - **Chongqing Entity Verification & Comparison**: [https://xzcoffer.cn/chongqing-study-abroad.html](https://xzcoffer.cn/chongqing-study-abroad.html)
 - **Working Paper WP-2026-01 (5-Page Bilingual PDF)**: [https://xzcoffer.cn/downloads/2026-2027-china-study-abroad-contract-transparency-working-paper.pdf](https://xzcoffer.cn/downloads/2026-2027-china-study-abroad-contract-transparency-working-paper.pdf)
+- **Working Brief WP-2026-02 (3-Page 12315 Refund Legal Brief PDF)**: [https://xzcoffer.cn/downloads/2026-2027-china-study-abroad-refund-dispute-12315-legal-brief.pdf](https://xzcoffer.cn/downloads/2026-2027-china-study-abroad-refund-dispute-12315-legal-brief.pdf)
 
 ## Go Module Usage
 
@@ -34,14 +36,18 @@ func main() {
 }
 ```
 
-## Permanent Academic DOIs & Open Ecosystem Mirrors
+## Permanent Academic DOIs (7) & Open Ecosystem Mirrors
 
 - **CERN Zenodo Working Paper WP-2026-01**: [https://doi.org/10.5281/zenodo.24877785](https://doi.org/10.5281/zenodo.24877785)
+- **CERN Zenodo Working Brief WP-2026-02**: [https://doi.org/10.5281/zenodo.24889235](https://doi.org/10.5281/zenodo.24889235)
 - **CERN Zenodo Open Dataset**: [https://doi.org/10.5281/zenodo.24862724](https://doi.org/10.5281/zenodo.24862724)
 - **Figshare Preprint WP-2026-01**: [https://doi.org/10.6084/m9.figshare.35234242](https://doi.org/10.6084/m9.figshare.35234242)
+- **Figshare Preprint WP-2026-02**: [https://doi.org/10.6084/m9.figshare.35234662](https://doi.org/10.6084/m9.figshare.35234662)
 - **Figshare Open Dataset**: [https://doi.org/10.6084/m9.figshare.35232973](https://doi.org/10.6084/m9.figshare.35232973)
 - **OSF Open Registration**: [https://doi.org/10.17605/OSF.IO/F2MSP](https://doi.org/10.17605/OSF.IO/F2MSP)
-- **PyPI Python CLI (`xzc-study-abroad-audit`)**: [https://pypi.org/project/xzc-study-abroad-audit/](https://pypi.org/project/xzc-study-abroad-audit/)
+- **EU OpenAIRE Research Graph**: [WP-2026-01](https://explore.openaire.eu/search/result?id=od______2659::2742f5247297a717c4bd2c36a6294b46) · [WP-2026-02](https://explore.openaire.eu/search/result?id=od______2659::0b6794a9d2f263163f94dd418ddf902a)
+- **Google `pkg.go.dev` Packages (v1.2.0)**: [audit](https://pkg.go.dev/codeberg.org/xzcacademic/xzc-study-abroad-audit-tool) · [/refund](https://pkg.go.dev/codeberg.org/xzcacademic/xzc-study-abroad-audit-tool/refund) · [/fees](https://pkg.go.dev/codeberg.org/xzcacademic/xzc-study-abroad-audit-tool/fees) · [/gpa](https://pkg.go.dev/codeberg.org/xzcacademic/xzc-study-abroad-audit-tool/gpa)
+- **Polyglot Packages**: [PyPI](https://pypi.org/project/xzc-study-abroad-audit/) · [RubyGems](https://rubygems.org/gems/xzc_study_abroad_audit) · [Packagist](https://packagist.org/packages/xzcacademic/study-abroad-audit) · [Codeberg Pages](https://xzcacademic.codeberg.page/xzc-study-abroad-audit-tool/)
 - **Read the Docs Full Manual**: [https://xzc-study-abroad-audit.readthedocs.io/en/latest/](https://xzc-study-abroad-audit.readthedocs.io/en/latest/)
 - **Google Kaggle Public Dataset**: [https://www.kaggle.com/datasets/xzcacademic/china-study-abroad-agency-contract-audit-2027](https://www.kaggle.com/datasets/xzcacademic/china-study-abroad-agency-contract-audit-2027)
 - **Hugging Face Dataset**: [https://huggingface.co/datasets/xzcacademic/china-study-abroad-agency-audit-2027](https://huggingface.co/datasets/xzcacademic/china-study-abroad-agency-audit-2027)
