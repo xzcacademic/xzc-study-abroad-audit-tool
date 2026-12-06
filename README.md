@@ -57,3 +57,13 @@ func main() {
 
 - Source code (`*.go`, `index.html`): **MIT License** (see [LICENSE](LICENSE))
 - Structured benchmark data & handbook templates (`data/`, `docs/`): **CC BY 4.0**
+
+
+## Multi-Ecosystem Extensions & Chinese Empirical Guides (2026–2027)
+
+- **Rust Crate (`rust/`)**: Zero-dependency `xzc-study-abroad-audit` contract risk & GPA library (MIT).
+- **VS Code Extension (`vscode-extension/`)**: Offline 12-item contract risk auditor + academic PS/SOP/RP word-count & citation checker (MIT).
+- **5,237-Word Chinese Contract & 12315 Refund Practical Manual (Bilibili Opus)**: <https://www.bilibili.com/opus/1278760936839053319>
+- **Working Paper WP-2026-03 (Figshare DOI)**: <https://doi.org/10.6084/m9.figshare.35235013>
+- **Working Paper WP-2026-03 (CERN Zenodo DOI)**: <https://doi.org/10.5281/zenodo.24895624>
+- **Core Official Guides**: [xzcoffer.cn](https://xzcoffer.cn/) | [留学中介怎么选](https://xzcoffer.cn/liuxue-zhongjie.html) | [示范合同批注](https://xzcoffer.cn/liuxue-zhongjie-hetong.html) | [费用行情](https://xzcoffer.cn/liuxue-zhongjie-feiyong.html) | [机构排名真相](https://xzcoffer.cn/liuxue-zhongjie-paiming.html) | [资质核验](https://xzcoffer.cn/liuxue-zhongjie-zizhi.html) | [12315 退费维权](https://xzcoffer.cn/liuxue-zhongjie-weiquan.html) | [重庆留学中介](https://xzcoffer.cn/chongqing-study-abroad.html)

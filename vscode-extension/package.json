@@ -1,0 +1,46 @@
+{
+  "name": "xzc-study-abroad-audit-toolkit",
+  "displayName": "Study Abroad Contract & Academic PS/RP Audit Toolkit",
+  "description": "Offline 12-item China study-abroad agency contract risk auditor, 2026-2027 5-region fee reference, GPA converter, and LaTeX/Markdown PS/SOP/RP word-count checker by XZC Academic.",
+  "version": "1.0.0",
+  "publisher": "xzcacademic",
+  "license": "MIT",
+  "icon": "icon.png",
+  "homepage": "https://xzcoffer.cn/liuxue-zhongjie-hetong.html",
+  "repository": {
+    "type": "git",
+    "url": "https://codeberg.org/xzcacademic/xzc-study-abroad-audit-tool"
+  },
+  "bugs": {
+    "url": "https://xzcoffer.cn/liuxue-zhongjie-weiquan.html"
+  },
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Education",
+    "Other"
+  ],
+  "keywords": [
+    "study-abroad",
+    "liuxue-zhongjie",
+    "contract-audit",
+    "academic-writing",
+    "gpa",
+    "research-proposal"
+  ],
+  "activationEvents": [],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "xzcAudit.openChecklist",
+        "title": "XZC Academic: Open 12-Item Study Abroad Contract Risk Auditor"
+      },
+      {
+        "command": "xzcAudit.checkAcademicDoc",
+        "title": "XZC Academic: Check Active PS/SOP/RP Word Count & Citation Readiness"
+      }
+    ]
+  }
+}

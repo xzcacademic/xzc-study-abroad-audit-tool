@@ -1,0 +1,15 @@
+[package]
+name = "xzc-study-abroad-audit"
+version = "0.1.0"
+edition = "2021"
+authors = ["XZC Academic Research Group <xzcoffer@xzcgoaboard.online>"]
+description = "Zero-dependency Rust library & CLI for auditing China study-abroad agency contracts (12-item risk score), 2026-2027 5-region fee benchmarks, and PRC Civil Code Art. 496-498 / 12315 refund compliance."
+license = "MIT"
+homepage = "https://xzcoffer.cn/liuxue-zhongjie-hetong.html"
+repository = "https://codeberg.org/xzcacademic/xzc-study-abroad-audit-tool"
+documentation = "https://xzc-study-abroad-audit.readthedocs.io/en/latest/"
+readme = "README.md"
+keywords = ["study-abroad", "contract-audit", "education", "china", "compliance"]
+categories = ["command-line-utilities", "text-processing"]
+
+[dependencies]
