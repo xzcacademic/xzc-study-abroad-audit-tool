@@ -1,0 +1,27 @@
+{
+  "name": "xzcacademic/study-abroad-audit",
+  "description": "2026-2027 China study-abroad agency contract transparency rubric (C1-C10) and destination fee benchmark toolkit (WP-2026-01) by XZC Academic.",
+  "type": "library",
+  "license": "MIT",
+  "homepage": "https://xzcoffer.cn/liuxue-zhongjie-hetong.html",
+  "keywords": ["study-abroad", "contract-audit", "consumer-protection", "education", "china"],
+  "authors": [
+    {
+      "name": "XZC Academic Research Group",
+      "email": "mrzeng67846283@gmail.com",
+      "homepage": "https://xzcoffer.cn/"
+    }
+  ],
+  "support": {
+    "docs": "https://xzc-study-abroad-audit.readthedocs.io/en/latest/",
+    "source": "https://codeberg.org/xzcacademic/xzc-study-abroad-audit-tool"
+  },
+  "require": {
+    "php": ">=8.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "XzcAcademic\\StudyAbroadAudit\\": "src/"
+    }
+  }
+}
