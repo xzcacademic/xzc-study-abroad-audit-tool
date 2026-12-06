@@ -32,7 +32,9 @@
 //   - CERN Zenodo Benchmark Dataset (DOI): https://doi.org/10.5281/zenodo.24862724
 //   - Figshare Preprint WP-2026-01 (DOI): https://doi.org/10.6084/m9.figshare.35234242
 //   - Figshare Open Dataset (DOI): https://doi.org/10.6084/m9.figshare.35232973
-//   - OSF Open Registration (DOI): https://doi.org/10.17605/OSF.IO/F2MSP
+//   - CERN Zenodo Working Brief WP-2026-02 (DOI): https://doi.org/10.5281/zenodo.24889235
+//   - Figshare Working Brief WP-2026-02 (DOI): https://doi.org/10.6084/m9.figshare.35234662
+//   - EU OpenAIRE Open Scholarly Archive (.eu): https://explore.openaire.eu/search/result?id=od______2659::2742f5247297a717c4bd2c36a6294b46
 //   - Python CLI Package on PyPI: https://pypi.org/project/xzc-study-abroad-audit/
 //   - Read the Docs Reference Manual: https://xzc-study-abroad-audit.readthedocs.io/en/latest/
 package audit
