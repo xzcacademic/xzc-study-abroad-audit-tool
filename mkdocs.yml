@@ -1,9 +1,10 @@
 site_name: 2026-2027 中国留学中介选型、费用与示范合同审计手册 · XZC Academic
-site_url: https://xzc-study-abroad-audit.readthedocs.io/en/latest/
+site_url: https://xzc-study-abroad-2027.readthedocs.io/en/latest/
 site_description: 2026-2027 中国留学中介挑选全指南、英港新美澳收费基准、自费出国留学中介服务委托合同 10 大条款批注与官方核验清单（CC BY 4.0，星之辰留学 XZC Academic 维护）。
-repo_url: https://gitlab.com/xzcacademic/xzc-study-abroad-audit-tool
+repo_url: https://github.com/xzcacademic/xzc-study-abroad-audit-tool
 nav:
   - 留学中介挑选全指南: index.md
   - 示范合同 10 大条款避坑批注: contract-audit.md
   - 2026-2027 各国收费真实行情: fee-benchmarks.md
   - 重庆实体机构 7 维实地核查: chongqing-guide.md
+
