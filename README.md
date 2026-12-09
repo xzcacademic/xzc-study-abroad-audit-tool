@@ -8,6 +8,10 @@ An open-source, zero-dependency **China Study Abroad Agency Transparency Scorer 
 ## Official Web Portals & Free Audit Tools
 
 - **XZC Academic Official Portal (星之辰留学官网)**: [https://xzcoffer.cn/](https://xzcoffer.cn/)
+- **2026–2027 Hong Kong Study Abroad Guide (香港留学 · 40 Verified Programs + HKD/CNY Calculator)**: [https://xzcoffer.cn/xianggang-liuxue.html](https://xzcoffer.cn/xianggang-liuxue.html) ([Requirements](https://xzcoffer.cn/xianggang-liuxue-tiaojian.html))
+- **2026–2027 UK Study Abroad Guide (英国留学 · 80 Verified Programs + GBP/IHS/28-Day Deposit Calculator)**: [https://xzcoffer.cn/yingguo-liuxue.html](https://xzcoffer.cn/yingguo-liuxue.html) ([Fee Breakdown](https://xzcoffer.cn/yingguo-liuxue-feiyong.html))
+- **2026–2027 USA Study Abroad Guide (美国留学 · 64 Verified Programs + GPA 4.0 & STEM 36-Mo OPT)**: [https://xzcoffer.cn/meiguo-liuxue.html](https://xzcoffer.cn/meiguo-liuxue.html) ([Tuition & Living](https://xzcoffer.cn/meiguo-liuxue-feiyong.html) · [F-1 Visa & STEM OPT](https://xzcoffer.cn/meiguo-f1-qianzheng.html))
+- **2026–2027 Study Abroad Institutions Verification & 4-Tier Comparison (留学机构)**: [https://xzcoffer.cn/liuxue-jigou.html](https://xzcoffer.cn/liuxue-jigou.html)
 - **2026–2027 Study-Abroad Agency Selection Guide & 10-Point Scorer**: [https://xzcoffer.cn/liuxue-zhongjie.html](https://xzcoffer.cn/liuxue-zhongjie.html)
 - **10-Clause Model Contract Audit & 12-Item Risk Diagnoser**: [https://xzcoffer.cn/liuxue-zhongjie-hetong.html](https://xzcoffer.cn/liuxue-zhongjie-hetong.html)
 - **Refund Dispute Escalation, 12315 Evidence Checklist & Written Notice Generator**: [https://xzcoffer.cn/liuxue-zhongjie-weiquan.html](https://xzcoffer.cn/liuxue-zhongjie-weiquan.html)
